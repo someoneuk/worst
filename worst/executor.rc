@@ -1,0 +1,33 @@
+#include <winver.h>
+#include "resource.h"
+
+IDR_WORST_ICON ICON "worst.ico"
+IDR_WORST_MANIFEST RT_MANIFEST "executor.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName", "Worst"
+            VALUE "FileDescription", "Worst - internal executor for Roblox"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "InternalName", "executor"
+            VALUE "OriginalFilename", "executor.exe"
+            VALUE "ProductName", "Worst"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
