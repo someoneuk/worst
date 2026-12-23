@@ -22,3 +22,7 @@ __pycache__/
 
 # Local agent instructions (not part of the project)
 AGENTS.md
+
+# For agent docs only
+_README.md
+
